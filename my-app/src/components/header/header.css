@@ -1,0 +1,52 @@
+.header {
+    border-bottom: 1px solid #ffffff;
+}
+
+.desktop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.desktop button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #E31E24;
+    border-radius: 20px;
+}
+.mobile {
+    display: none;
+}
+
+
+@media (max-width: 500px) {
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: flex;
+        padding: 15px 10px;
+    }
+
+    .mobile img {
+        width: 140px;
+    }
+}
+
+
+.b-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}

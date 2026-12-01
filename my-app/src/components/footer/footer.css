@@ -1,0 +1,19 @@
+.footer {
+    border-top: 1px solid #ffffff;
+    margin-top: 70px;
+}
+.ask {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 40px;
+}
+
+.nev {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.click {
+    text-decoration: none;
+}
