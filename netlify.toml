@@ -1,0 +1,4 @@
+[build]
+  base = "my-app"
+  command = "npm ci --no-audit --no-fund && CI=false npm run build"
+  publish = "build"
